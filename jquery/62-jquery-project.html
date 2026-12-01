@@ -492,27 +492,25 @@
 
                 <h2>تمرین</h2>
 
-                <div class="callout">
+                <p>
                     <b>سوال: </b>
                     پروژه را طوری تغییر دهید که با کلیک روی متن یک کار، آن کار خط خورده شود و دوباره با کلیک، حالت عادی برگردد. کدام متد jQuery برای جابهجایی کلاس مناسب است؟
-                </div>
+                </p>
 
-                <div class="callout">
+                <p>
                     <b>پاسخ: </b>
                     از <code>toggleClass("done")</code> استفاده میکنید. شنوندهای نمایندگی روی <code>#tasks li span</code> بگذارید و در CSS بنویسید <code>.done{text-decoration:line-through}</code>. چون آیتمها داینامیکاند، باز هم باید از <code>.on("click", "span", ...)</code> استفاده کنید.
-                </div>
+                </p>
 
                 <h2>خلاصهی فصل</h2>
 
-                <div class="callout">
-                    <ul>
-                        <li><code>val().trim()</code> ورودی را تمیز میکند و خالی بودنش را چک میکنید.</li>
-                        <li><code>append()</code> المان میسازد؛ بدون نمایندگی رویداد، شنوندهها روی المانهای新 کار نمیکنند.</li>
-                        <li><code>.on(event, selector, handler)</code> حتی روی المانهای آینده کار میکند.</li>
-                        <li><code>fadeOut(callback)</code> انیمیشن را تمام میکند و سپس <code>remove()</code> واقعی انجام میدهد.</li>
-                        <li><code>localStorage</code> فقط رشته میخورد: <code>stringify</code> موقع ذخیره، <code>parse</code> موقع خواندن.</li>
-                    </ul>
-                </div>
+                <ul>
+                    <li><code>val().trim()</code> ورودی را تمیز میکند و خالی بودنش را چک میکنید.</li>
+                    <li><code>append()</code> المان میسازد؛ بدون نمایندگی رویداد، شنوندهها روی المانهای新 کار نمیکنند.</li>
+                    <li><code>.on(event, selector, handler)</code> حتی روی المانهای آینده کار میکند.</li>
+                    <li><code>fadeOut(callback)</code> انیمیشن را تمام میکند و سپس <code>remove()</code> واقعی انجام میدهد.</li>
+                    <li><code>localStorage</code> فقط رشته میخورد: <code>stringify</code> موقع ذخیره، <code>parse</code> موقع خواندن.</li>
+                </ul>
 
                 <div class="callout">
                     <b>نکته: </b>
