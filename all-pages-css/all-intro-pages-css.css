@@ -1453,6 +1453,7 @@ main.content th,main.content td{white-space:normal;overflow-wrap:anywhere;}
 @media (max-width:980px){.container-1-2{width:94% !important;}}
 @media (max-width:750px){.container-1-2{width:calc(100% - 24px) !important;}}
 main.content p,main.content ul.plain,main.content ol.plain,.callout,.code-card{max-width:100% !important;}
+.lesson-nav{max-width:100% !important;}
 main.content table{table-layout:fixed;width:100%;max-width:100% !important;}
 main.content th,main.content td{overflow-wrap:anywhere;}
 html,body,.container-1,.header,main.content{overflow-x:clip;}
