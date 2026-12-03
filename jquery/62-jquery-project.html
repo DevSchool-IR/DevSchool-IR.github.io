@@ -466,7 +466,7 @@
                     <tbody>
                         <tr><td><code>val()</code></td><td>خواندن و خالی کردن ورودی</td><td>۴۴</td></tr>
                         <tr><td><code>trim()</code></td><td>پاک کردن فاصلههای متن</td><td>۴۵</td></tr>
-                        <tr><td><code>append()</code></td><td>ساخت آیتم新</td><td>۲۸</td></tr>
+                        <tr><td><code>append()</code></td><td>ساخت آیتم تازه</td><td>۲۸</td></tr>
                         <tr><td><code>.on()</code></td><td>نمایندگی رویداد روی والد</td><td>۱۳</td></tr>
                         <tr><td><code>closest()</code></td><td>رسیدن به <code>li</code> مربوطه</td><td>۳۴</td></tr>
                         <tr><td><code>fadeOut()</code></td><td>حذف نرم با افکت</td><td>۱۹</td></tr>
@@ -482,7 +482,7 @@
                         <tr><th>اشتباه</th><th>نتیجه</th><th>راه درست</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td>شنونده روی تک تک <code>.del</code></td><td>دکمههای新 شنونده نمیگیرند</td><td>شنونده روی <code>#tasks</code></td></tr>
+                        <tr><td>شنونده روی تک تک <code>.del</code></td><td>دکمههای تازه شنونده نمیگیرند</td><td>شنونده روی <code>#tasks</code></td></tr>
                         <tr><td><code>class="del"</code> داخل رشتهی دوتایی</td><td>خطای نگارش جاوااسکریپت</td><td><code>class='del'</code></td></tr>
                         <tr><td><code>remove()</code> بیرون از <code>fadeOut</code></td><td>دکمه پاک میشود نه آیتم</td><td>داخل کالبک <code>fadeOut</code></td></tr>
                         <tr><td>خالی نکردن ورودی</td><td>کار بعدی به متن قبلی میچسبد</td><td><code>val("")</code> بعد از اضافهکردن</td></tr>
@@ -506,7 +506,7 @@
 
                 <ul>
                     <li><code>val().trim()</code> ورودی را تمیز میکند و خالی بودنش را چک میکنید.</li>
-                    <li><code>append()</code> المان میسازد؛ بدون نمایندگی رویداد، شنوندهها روی المانهای新 کار نمیکنند.</li>
+                    <li><code>append()</code> المان میسازد؛ بدون نمایندگی رویداد، شنوندهها روی المانهای تازه کار نمیکنند.</li>
                     <li><code>.on(event, selector, handler)</code> حتی روی المانهای آینده کار میکند.</li>
                     <li><code>fadeOut(callback)</code> انیمیشن را تمام میکند و سپس <code>remove()</code> واقعی انجام میدهد.</li>
                     <li><code>localStorage</code> فقط رشته میخورد: <code>stringify</code> موقع ذخیره، <code>parse</code> موقع خواندن.</li>
