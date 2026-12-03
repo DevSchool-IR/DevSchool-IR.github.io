@@ -1,4 +1,4 @@
-﻿:root {
+:root {
 	--ink: #0B0F0E;
 	--paper: #F6F8F5;
 	--panel: #111614;
@@ -1297,19 +1297,7 @@ footer .logo {
 
 
 
-@media screen and (max-width:265px) {
 
-    .w-error{
-        display: block;
-
-    }
-
-    .container-1 , .container-1-2 , .container-4{
-        display: none;
-    }
-
-    
-}
 
 
 @media screen and (max-width:168px) {
@@ -1458,3 +1446,13 @@ main.content th,main.content td{white-space:normal;overflow-wrap:anywhere;}
 
 /* ===== ds-hidedot: hide result titlebar dot, keep layout ===== */
 .try-result-wrap .try-titlebar span{opacity:0;}
+
+/* ===== ds-responsive: fluid lesson width, fit tables, no tiny-width warning ===== */
+:root{--maxw:1440px;}
+.container-1-2{width:min(96%,var(--maxw)) !important;margin-inline:auto !important;gap:40px !important;}
+@media (max-width:980px){.container-1-2{width:94% !important;}}
+@media (max-width:750px){.container-1-2{width:calc(100% - 24px) !important;}}
+main.content p,main.content ul.plain,main.content ol.plain,.callout,.code-card{max-width:100% !important;}
+main.content table{table-layout:fixed;width:100%;max-width:100% !important;}
+main.content th,main.content td{overflow-wrap:anywhere;}
+html,body,.container-1,.header,main.content{overflow-x:clip;}
