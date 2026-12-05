@@ -671,6 +671,7 @@
   function enhance(editor) {
     if (editor.dataset.hlReady) return;
     editor.dataset.hlReady = '1';
+    editor.setAttribute('wrap', 'soft');
     var wrap = document.createElement('div');
     wrap.className = 'try-edit-wrap';
     var bar = document.createElement('div');

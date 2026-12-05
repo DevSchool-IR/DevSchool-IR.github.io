@@ -1165,3 +1165,24 @@ footer .logo {
   var(--bg);
 }
 
+/* ===== ds-naturalfloat: calmer, organic float for the homepage code cards ===== */
+.hero-code{
+  animation:dsCardFloat 10s cubic-bezier(.45,.05,.55,.95) infinite;
+  will-change:transform;
+}
+@keyframes dsCardFloat{
+  0%,100%{transform:translate3d(0,0,0) rotate(-.2deg) scale(1);}
+  20%{transform:translate3d(1px,-3px,0) rotate(0deg) scale(1.004);}
+  45%{transform:translate3d(0,-5px,0) rotate(.2deg) scale(1.007);}
+  70%{transform:translate3d(-1px,-2px,0) rotate(.05deg) scale(1.003);}
+  88%{transform:translate3d(0,1px,0) rotate(-.1deg) scale(1);}
+}
+.hero-chip.chip-a{animation:dsChipFloat 7.5s ease-in-out infinite;animation-delay:-2s;}
+.hero-chip.chip-b{animation:dsChipFloat 9.5s ease-in-out infinite reverse;animation-delay:-4s;}
+@keyframes dsChipFloat{
+  0%,100%{transform:translate3d(0,0,0) rotate(-1deg);}
+  50%{transform:translate3d(2px,-5px,0) rotate(1.5deg);}
+}
+@media (prefers-reduced-motion: reduce){
+  .hero-code,.hero-chip{animation:none !important;will-change:auto;}
+}
